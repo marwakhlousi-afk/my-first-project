@@ -1,0 +1,12 @@
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  bottom: 0px;
+  font-size: large;
+
+  color: black;
+  background-color: aqua;
+  gap: 50px;
+}
