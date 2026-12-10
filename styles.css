@@ -1,7 +1,5 @@
-header{
-    text-align: center;
-    padding: 20px;
-}
-h1{
-    font-size: 32px;
-}
+@import "components/button.css";
+@import "components/card.css";
+@import "components/header.css";
+@import "components/navigation.css";
+@import "components/global.css";
