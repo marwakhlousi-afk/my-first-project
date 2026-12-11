@@ -7,6 +7,28 @@
   font-size: large;
 
   color: black;
-  background-color: pink;
+  background-color: palevioletred;
   gap: 50px;
+}
+
+.tags {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  list-style: none;
+  font-size: 40px;
+}
+
+.question-card {
+  background-color: aqua;
+
+  font-size: x-large;
+}
+
+h1 {
+  background-color: hotpink;
+}
+details {
+  background-color: aquamarine;
 }

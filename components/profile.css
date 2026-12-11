@@ -1,0 +1,30 @@
+p {
+  font-size: x-large;
+  color: deeppink;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  bottom: 0px;
+  font-size: large;
+  color: black;
+  background-color: aqua;
+  gap: 50px;
+  font-size: larger;
+}
+
+h2 {
+  color: black;
+}
+
+button {
+  font-size: large;
+}
+
+p {
+  font-size: x-large;
+  color: deeppink;
+}
